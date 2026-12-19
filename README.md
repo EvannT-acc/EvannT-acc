@@ -1,6 +1,6 @@
 <img align="left" alt="Hi" width="100%" src="https://raw.githubusercontent.com/EvannT-acc/EvannT-acc/main/assets/hi.png" />
 
-<a href="https://evann-terrier-portfolio.pages.dev/">
+<a href="https://evann-terrier.pages.dev/">
   <img align="left" alt="Link" width="100%" src="https://raw.githubusercontent.com/EvannT-acc/EvannT-acc/main/assets/link.png" />
 </a>
 
